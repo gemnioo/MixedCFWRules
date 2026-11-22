@@ -102,7 +102,7 @@ payload:
   - DOMAIN,i.pki.goog
   - DOMAIN,o.pki.goog
   - DOMAIN,ocsp.pki.goog
-  # WIndows Update
+  # Windows Update
   - DOMAIN,adl.windows.com
   # Immersive Translate
   - DOMAIN,ai.immersivetranslate.com
@@ -365,6 +365,9 @@ payload:
 
   # 58
   - DOMAIN-SUFFIX,58.com
+
+  # China uniompay
+  - DOMAIN-SUFFIX,95516.com
 
   # Alibaba
   - DOMAIN-SUFFIX,1688.com
