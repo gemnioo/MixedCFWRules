@@ -368,6 +368,7 @@ payload:
 
   # China uniompay
   - DOMAIN-SUFFIX,95516.com
+  - DOMAIN-SUFFIX,easytomessage.com
 
   # Alibaba
   - DOMAIN-SUFFIX,1688.com
