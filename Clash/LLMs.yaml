@@ -126,6 +126,10 @@ payload:
   - DOMAIN-SUFFIX,hcaptcha.com
   - DOMAIN,api.revenuecat.com
 
+  # Portal KYC
+  - DOMAIN,portal.anthropic.com
+  - DOMAIN,inquiry.withpersona.com
+  - DOMAIN-SUFFIX,withpersona.com
   # Claude
   - DOMAIN,cdn.usefathom.com
   - DOMAIN,api.anthropic.com
