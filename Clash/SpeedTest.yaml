@@ -121,6 +121,8 @@ payload:
   - DOMAIN,ping.nxtrace.org
   - DOMAIN-SUFFIX,nxtrace.org
   - DOMAIN,ip.fm
+  - DOMAIN,4.ip.fm
+  - DOMAIN,6.ip.fm
   - DOMAIN,v4.ident.me
   - DOMAIN,v6.ident.me
   - DOMAIN-SUFFIX,ident.me
