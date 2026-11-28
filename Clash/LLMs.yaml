@@ -50,6 +50,9 @@ payload:
   - DOMAIN-SUFFIX,sandbox.googleapis.com
   - DOMAIN,type.googleapis.com
 
+  # ChatGPT Ads Measurement Pixel SDK
+  # DOMAIN,bzr.openai.com
+  # DOMAIN,bzrcdn.openai.com
   # OpenAI
   - DOMAIN,chat.com
   - DOMAIN,openai.fm
