@@ -129,7 +129,12 @@ payload:
   # Portal KYC
   - DOMAIN,portal.anthropic.com
   - DOMAIN,inquiry.withpersona.com
+  - DOMAIN,webrtc-consumer.withpersona.com
   - DOMAIN-SUFFIX,withpersona.com
+  # Fingerprint (formerly FingerprintJS)
+  - DOMAIN,fpcdn.io
+  - DOMAIN,use1-turn.fpjs.io
+  - DOMAIN,use1.fptls.com
   # Claude
   - DOMAIN,cdn.usefathom.com
   - DOMAIN,api.anthropic.com
