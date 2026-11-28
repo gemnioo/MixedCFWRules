@@ -3,7 +3,11 @@ payload:
   # Source DivineEngine/Profiles/blob/master/Clash/RuleSet/Guard/Hijacking.yaml
   # Update with Janlay's public ruleset blocked-domains-clash.txt 
 
-  # add by me 
+  # ChatGPT Ads Measurement Pixel SDK `https://developers.openai.com/ads/measurement-pixel#configure-a-content-security-policy`
+  - DOMAIN,bzr.openai.com
+  - DOMAIN,bzrcdn.openai.com
+
+  # add by me
   - DOMAIN,support.theguardian.com
   - DOMAIN,contributions.guardianapis.com
   - DOMAIN,static.theguardian.com
