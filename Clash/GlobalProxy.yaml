@@ -159,6 +159,7 @@ payload:
   - DOMAIN,check.linux.do
   - DOMAIN,status.linux.do
   - DOMAIN-SUFFIX,linux.do
+  - DOMAIN,ping.ldstatic.com
   # DOMAIN-SUFFIX,poe.com
   # DOMAIN-SUFFIX,meta.ai
   # DOMAIN-SUFFIX,perplexity.ai
