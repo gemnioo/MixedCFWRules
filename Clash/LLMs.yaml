@@ -41,7 +41,7 @@ payload:
   - DOMAIN,opal.google
   - DOMAIN-SUFFIX,google
   - DOMAIN,app.new
-  # Anti-gravity
+  # antigravity App from v2.39.0 Fixed Go backend (language_server) follow System Proxy
   - DOMAIN,antigravity.google
   - DOMAIN,antigravity-unleash.goog
   - DOMAIN,cloudcode-pa.googleapis.com
