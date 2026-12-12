@@ -46,7 +46,7 @@ payload:
   # === Music Service ===
   ## NetEase
   - "+.music.163.com"
-  - "*.126.net"
+  - "+.126.net"
   ## Baidu
   - musicapi.taihe.com
   - music.taihe.com
