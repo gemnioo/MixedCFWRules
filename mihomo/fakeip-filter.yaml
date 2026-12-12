@@ -19,6 +19,11 @@ payload:
   - "*.msftconnecttest.com"
   - "*.msftncsi.com"
   # === NTP Service ===
+  - ntp.org.cn
+  - ntp.ntsc.ac.cn
+  - ntp.tencent.com
+  - ntp1.aliyun.com
+  - time1.cloud.tencent.com
   - "time.*.com"
   - "time.*.gov"
   - "time.*.edu.cn"
@@ -42,7 +47,6 @@ payload:
   - "*.time.edu.cn"
   - "*.ntp.org.cn"
   - "+.pool.ntp.org"
-  - time1.cloud.tencent.com
   # === Music Service ===
   ## NetEase
   - "+.music.163.com"
