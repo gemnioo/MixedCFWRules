@@ -123,11 +123,16 @@ payload:
   - DOMAIN,ip.fm
   - DOMAIN,4.ip.fm
   - DOMAIN,6.ip.fm
+  - DOMAIN,ident.me
   - DOMAIN,v4.ident.me
   - DOMAIN,v6.ident.me
+  - DOMAIN,ipecho.net
+  - DOMAIN,ifconfig.me
   - DOMAIN-SUFFIX,ident.me
+  - DOMAIN,icanhazip.com
   - DOMAIN,ipv4.icanhazip.com
   - DOMAIN,ipv6.icanhazip.com
+  - DOMAIN,checkip.amazonaws.com
 
   # Down Detector
   - DOMAIN,downdetector.hk
