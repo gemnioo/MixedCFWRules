@@ -68,6 +68,8 @@ payload:
   - DOMAIN-SUFFIX,firefox.com
   - DOMAIN-SUFFIX,firefox.com.cn
   - DOMAIN-SUFFIX,firefoxusercontent.com
+  # DOMAIN,firefox-portal-detection.com
+  - DOMAIN,firefox-portal-detection.com
   - DOMAIN,stun.services.mozilla1.com
   - DOMAIN,merino.services.mozilla.com
   - DOMAIN-SUFFIX,services.mozilla1.com
