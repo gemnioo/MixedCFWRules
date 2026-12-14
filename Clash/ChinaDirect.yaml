@@ -634,7 +634,8 @@ payload:
   - DOMAIN-SUFFIX,pplive.com
   - DOMAIN-SUFFIX,pptv.com
 
-  # PDD 拼多多
+  # PDD 拼夕夕
+  - DOMAIN-SUFFIX,pddpic.com
   - DOMAIN-SUFFIX,pinduoduo.com
   - DOMAIN-SUFFIX,yangkeduo.com
 
