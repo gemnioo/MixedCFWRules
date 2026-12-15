@@ -77,6 +77,7 @@ payload:
   - DOMAIN-SUFFIX,cdn-vitals.com
   - DOMAIN,api.floors.dev
   - DOMAIN,optimise.net
+  - DOMAIN,mores.statisticslinks.com
 
   # Apple’s iadsdk
   - DOMAIN,ca.iadsdk.apple.com
