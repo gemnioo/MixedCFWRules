@@ -91,6 +91,9 @@ payload:
   - DOMAIN-SUFFIX,turn.livekit.cloud
   # ChatGPT voice mode UDP 3478 request
   - DOMAIN-SUFFIX,host.livekit.cloud
+  # LiveKit Realtime API docs: https://docs.livekit.io/agents/integrations/openai/
+  - DOMAIN-SUFFIX,ivekit.io
+
   - DOMAIN,learn.chatgpt.com
   - DOMAIN-SUFFIX,chatgpt.com
   - DOMAIN,cdn.openaimerge.com
