@@ -374,6 +374,7 @@ payload:
   - DOMAIN,ai.gitee.com
   - DOMAIN-SUFFIX,worldlabs.ai
   - DOMAIN-SUFFIX,dify.ai
+  - DOMAIN-SUFFIX,cua.ai
   - DOMAIN-SUFFIX,opencode.ai
   - DOMAIN-SUFFIX,mem0.ai
   - DOMAIN,smithery.ai
