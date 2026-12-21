@@ -152,6 +152,16 @@ payload:
   - DOMAIN,assets.ctfassets.net
   - DOMAIN,downloads.ctfassets.net
   - DOMAIN-SUFFIX,ctfassets.net
+
+  # f**k Immersion Translate version from 1.18.7
+  - DOMAIN,ai.immersivetranslate.com
+  - DOMAIN,api.immersivetranslate.com
+  - DOMAIN,api2.immersivetranslate.com
+  - DOMAIN,s.immersivetranslate.com
+  - DOMAIN,worker.immersivetranslate.com
+  - DOMAIN,immersive-translate.owenyoung.com
+  - DOMAIN,config.immersivetranslate.com
+  - DOMAIN-SUFFIX,immersivetranslate.com
   
   # Some LLMs not so restricted for IP
   - DOMAIN,priceai.cc
