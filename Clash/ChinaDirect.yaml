@@ -105,7 +105,7 @@ payload:
   # Windows Update
   - DOMAIN,adl.windows.com
   
-  # Immersive Translate  (btw f**k from version > 1.18.7
+  # Immersive Translate  (btw f**k from version > 1.18.1
   - DOMAIN,api-edge.cognitive.microsofttranslator.com
   - DOMAIN-SUFFIX,immersivetranslate.net
   - DOMAIN,assets.immersivetranslate.cn
