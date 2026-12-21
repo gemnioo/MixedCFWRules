@@ -153,7 +153,7 @@ payload:
   - DOMAIN,downloads.ctfassets.net
   - DOMAIN-SUFFIX,ctfassets.net
 
-  # f**k Immersion Translate version from 1.18.7
+  # f**k Immersion Translate version from 1.18.1
   - DOMAIN,ai.immersivetranslate.com
   - DOMAIN,api.immersivetranslate.com
   - DOMAIN,api2.immersivetranslate.com
