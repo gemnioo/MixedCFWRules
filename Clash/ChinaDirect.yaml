@@ -104,17 +104,8 @@ payload:
   - DOMAIN,ocsp.pki.goog
   # Windows Update
   - DOMAIN,adl.windows.com
-  # Immersive Translate
-  - DOMAIN,ai.immersivetranslate.com
-  - DOMAIN,api.immersivetranslate.com
-  - DOMAIN,api2.immersivetranslate.com
-  - DOMAIN,s.immersivetranslate.com
-  - DOMAIN,worker.immersivetranslate.com
-  - DOMAIN,api-edge.cognitive.microsofttranslator.com
-  - DOMAIN,immersive-translate.owenyoung.com
-  - DOMAIN,config.immersivetranslate.com
+  # Immersive Translate  (btw f**k from version > 1.18.7
   - DOMAIN-SUFFIX,immersivetranslate.net
-  - DOMAIN-SUFFIX,immersivetranslate.com
   - DOMAIN,assets.immersivetranslate.cn
   # DOMAIN,analytics.immersivetranslate.com
   # DOMAIN,immersivetranslate.substack.com
