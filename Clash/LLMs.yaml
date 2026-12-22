@@ -384,6 +384,7 @@ payload:
   - DOMAIN-SUFFIX,granola.ai
   - DOMAIN-SUFFIX,contextarena.ai
   - DOMAIN-SUFFIX,runpulse.com
+  - DOMAIN,borischerny.com
   - DOMAIN,diabrowser.engineering
   - DOMAIN,karpathy.bearblog.dev
   - DOMAIN,situational-awareness.ai
