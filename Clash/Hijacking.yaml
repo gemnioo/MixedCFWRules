@@ -78,6 +78,7 @@ payload:
   - DOMAIN,api.floors.dev
   - DOMAIN,optimise.net
   - DOMAIN,mores.statisticslinks.com
+  - DOMAIN,nimh-api.digital-abuse-prevention.amazon.dev
 
   # Apple’s iadsdk
   - DOMAIN,ca.iadsdk.apple.com
